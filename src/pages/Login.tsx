@@ -20,8 +20,8 @@ import { auth } from "../firebase/connection";
  * @returns {JSX.Element}
  */
 const Login: React.FC = () => {
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
+  const [email, setEmail] = useState("demogym@gmail.com");
+  const [password, setPassword] = useState("demo1234");
   const [loading, setLoading] = useState(false);
   const [errorMsg, setErrorMsg] = useState("");
   const [showPassword, setShowPassword] = useState(false);
